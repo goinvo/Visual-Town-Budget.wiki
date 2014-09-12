@@ -1,11 +1,10 @@
 
-
 The current list of towns using this service include:
-* Arlington, MA
-* Cohasset, MA
-* Mansfield, MA
+* Arlington, MA: http://www.arlingtonvisualbudget.org/
+* Cohasset, MA: http://www.cohassetvisualbudget.org/
+* Mansfield, MA: http://www.mansfieldvisualbudget.org/
 * Melrose, MA
-* Newburyport, MA
+* Newburyport, MA: http://www.newburyportvisualbudget.org/
 * Salem, MA
 
 If you have any questions about the service, please email us at arlington-internal@goinvo.com.
