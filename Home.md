@@ -1,19 +1,19 @@
-
 The current list of towns using this service include:
 * Arlington, MA: http://www.arlingtonvisualbudget.org/
 * Bourne, MA
 * Cohasset, MA: http://www.cohassetvisualbudget.org/
-* Essex, MA
+* Essex, MA: http://www.essexvisualbudget.org/
+* Hadley, MA
 * Mansfield, MA: http://www.mansfieldvisualbudget.org/
 * Melrose, MA
-* Newburyport, MA: http://www.newburyportvisualbudget.org/
-* Salem, MA
-* Sterling, MA
 * Mendon, MA
+* Newburyport, MA: http://www.newburyportvisualbudget.org/
 * Somerset, MA: http://somersetvisualbudget.org/
 
 In progress:
 * Ashland, MA
+* Salem, MA
+* Sterling, MA
 * Whitman, MA
 
 Forked:
