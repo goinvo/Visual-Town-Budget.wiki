@@ -6,13 +6,14 @@ The current list of towns using this service include:
 * Hadley, MA
 * Mansfield, MA: http://www.mansfieldvisualbudget.org/
 * Melrose, MA
-* Mendon, MA
+
 * Newburyport, MA: http://www.newburyportvisualbudget.org/
 * Somerset, MA: http://somersetvisualbudget.org/
 * Lexington, MA: http://www.lexingtonvisualbudget.org/
 
 In progress:
 * Ashland, MA
+* Mendon, MA
 * Salem, MA
 * Sterling, MA
 * Whitman, MA
