@@ -9,6 +9,7 @@ The current list of towns using this service include:
 * Newburyport, MA: http://www.newburyportvisualbudget.org/
 * Somerset, MA: http://somersetvisualbudget.org/
 * Lexington, MA: http://www.lexingtonvisualbudget.org/
+* Mendon Upton Regional School District: http://vtb.mursd.org/
 
 In progress:
 * Ashland, MA
